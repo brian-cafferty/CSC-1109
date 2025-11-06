@@ -6,14 +6,14 @@ Stanford University,United States of America
 Princeton University,United States of America
 University of Cambridge,United Kingdom
 University of Oxford,United Kingdom
-University of California,Berkeley
+University of California - Berkeley,United States of America
 Imperial College London,United Kingdom
 Yale University,United States of America
-University of California,Los Angeles
+University of California - Los Angeles,United States of America
 University of Chicago,United States of America
 Johns Hopkins University,United States of America
 Cornell University,United States of America
-ETH Zurich â Swiss Federal Institute of Technology Zurich,Switzerland
+ETH Zurich – Swiss Federal Institute of Technology Zurich,Switzerland
 University of Michigan,United States of America
 University of Toronto,Canada
 Columbia University,United States of America
@@ -27,32 +27,32 @@ Northwestern University,United States of America
 University of Tokyo,Japan
 Georgia Institute of Technology,United States of America
 Pohang University of Science and Technology,South Korea
-University of California,Santa Barbara
+University of California - Santa Barbara,United States of America
 University of British Columbia,Canada
 University of North Carolina at Chapel Hill,United States of America
-University of California,San Diego
+University of California - San Diego,United States of America
 University of Illinois at Urbana-Champaign,United States of America
 National University of Singapore,Singapore
 McGill University,Canada
 University of Melbourne,Australia
 Peking University,China
 Washington University in St Louis,United States of America
-Ãcole Polytechnique,France
+École Polytechnique,France
 University of Edinburgh,United Kingdom
 Hong Kong University of Science and Technology,Hong Kong
-Ãcole Normale SupÃ©rieure,France
+École Normale Supérieure,France
 Australian National University,Australia
 Karolinska Institute,Sweden
-University of GÃ¶ttingen,Germany
+University of Göttingen,Germany
 University of Wisconsin,United States of America
 Rice University,United States of America
-Ãcole Polytechnique FÃ©dÃ©rale de Lausanne,Switzerland
-University of California,Irvine
+École Polytechnique Fédérale de Lausanne,Switzerland
+University of California - Irvine,United States of America
 University of Science and Technology of China,China
 Vanderbilt University,United States of America
 University of Minnesota,United States of America
 Tufts University,United States of America
-University of California,Davis
+University of California - Davis,United States of America
 Brown University,United States of America
 University of Massachusetts,United States of America
 Kyoto University,Japan
@@ -67,7 +67,7 @@ Case Western Reserve University,United States of America
 Ohio State University,United States of America
 University of Colorado Boulder,United States of America
 University of Bristol,United Kingdom
-University of California,Santa Cruz
+University of California - Santa Cruz,United States of America
 Yeshiva University,United States of America
 University of Sydney,Australia
 University of Virginia,United States of America
@@ -75,7 +75,7 @@ University of Adelaide,Australia
 University of Southern California,United States of America
 William & Mary,United States of America
 Trinity College Dublin,Republic of Ireland
-Kingâs College London,United Kingdom
+King’s College London,United Kingdom
 Stony Brook University,United States of America
 Korea Advanced Institute of Science and Technology (KAIST),South Korea
 University of Sussex,United Kingdom
@@ -86,7 +86,7 @@ University of Utah,United States of America
 Durham University,United Kingdom
 London School of Economics and Political Science,United Kingdom
 University of Manchester,United Kingdom
-Royal Holloway,University of London
+Royal Holloway - University of London,United Kingdom
 Lund University,Sweden
 University of Southampton,United Kingdom
 University of Zurich,Switzerland
@@ -96,14 +96,14 @@ University College Dublin,Republic of Ireland
 George Washington University,United States of America
 University of Arizona,United States of America
 University of Basel,Switzerland
-University of Maryland,College Park
+University of Maryland - College Park,United States of America
 Dartmouth College,United States of America
-Ãcole Normale SupÃ©rieure de Lyon,France
+École Normale Supérieure de Lyon,France
 Technical University of Munich,Germany
 University of Helsinki,Finland
 University of St Andrews,United Kingdom
 Rensselaer Polytechnic Institute,United States of America
-Rutgers,the State University of New Jersey
+Rutgers - the State University of New Jersey,United States of America
 Purdue University,United States of America
 National Tsing Hua University,Taiwan
 University of Cape Town,South Africa
@@ -114,8 +114,8 @@ Bilkent University,Turkey
 Tokyo Institute of Technology,Japan
 Eindhoven University of Technology,Netherlands
 National Taiwan University,Taiwan
-University of Hawaiâi at MÄnoa,United States of America
-University of California,Riverside
+University of Hawai’i at Mānoa,United States of America
+University of California - Riverside,United States of America
 University of Geneva,Switzerland
 KU Leuven,Belgium
 Nanjing University,China
@@ -150,7 +150,7 @@ Uppsala University,Sweden
 Hong Kong Polytechnic University,Hong Kong
 University of Aberdeen,United Kingdom
 Delft University of Technology,Netherlands
-Birkbeck,University of London
+Birkbeck - University of London,United Kingdom
 Newcastle University,United Kingdom
 University of New South Wales,Australia
 Pompeu Fabra University,Spain
@@ -167,7 +167,7 @@ University of Amsterdam,Netherlands
 University of Liverpool,United Kingdom
 Aarhus University,Denmark
 University of Leeds,United Kingdom
-University of WÃ¼rzburg,Germany
+University of Würzburg,Germany
 University of Groningen,Netherlands
 Sun Yat-sen University,China
 Goethe University Frankfurt,Germany
@@ -187,7 +187,7 @@ University of Twente,Netherlands
 University of Konstanz,Germany
 Karlsruhe Institute of Technology,Germany
 University of Innsbruck,Austria
-University of TÃ¼bingen,Germany
+University of Tübingen,Germany
 Drexel University,United States of America
 University of Cincinnati,United States of America
 Yonsei University,South Korea
@@ -214,11 +214,11 @@ Medical University of South Carolina,United States of America
 Texas A&M University,United States of America
 University of Reading,United Kingdom
 Tel Aviv University,Israel
-Paris Diderot University â Paris 7,France
-UniversitÃ© Catholique de Louvain,Belgium
+Paris Diderot University – Paris 7,France
+Université Catholique de Louvain,Belgium
 University of Miami,United States of America
-Queenâs University,Canada
-University of SÃ£o Paulo,Brazil
+Queen’s University,Canada
+University of São Paulo,Brazil
 University of Oslo,Norway
 University of Ottawa,Canada
 University of Western Australia,Australia
@@ -233,7 +233,7 @@ Northeastern University,United States of America
 Technion Israel Institute of Technology,Israel
 Tulane University,United States of America
 Ulm University,Germany
-UmeÃ¥ University,Sweden
+Umeå University,Sweden
 University at Buffalo,United States of America
 University of Essex,United Kingdom
 University of Georgia,United States of America
@@ -244,7 +244,7 @@ University of South Carolina,United States of America
 University of Strasbourg,France
 University of Waterloo,Canada
 University of Western Ontario,Canada
-UniversitÃ© Libre de Bruxelles,Belgium
+Université Libre de Bruxelles,Belgium
 Carleton University,Canada
 Chalmers University of Technology,Sweden
 Colorado State University,United States of America
@@ -267,7 +267,7 @@ Brunel University London,United Kingdom
 Johannes Kepler University of Linz,Austria
 Kyushu University,Japan
 Norwegian University of Science and Technology,Norway
-Queenâs University Belfast,United Kingdom
+Queen’s University Belfast,United Kingdom
 Ruhr University Bochum,Germany
 Stellenbosch University,South Africa
 Tilburg University,Netherlands
@@ -300,7 +300,7 @@ University of Guelph,Canada
 University of Iceland,Iceland
 University of Kansas,United States of America
 University of Kentucky,United States of America
-University of MÃ¼nster,Germany
+University of Münster,Germany
 University of Newcastle,Australia
 University of Texas at San Antonio,United States of America
 University of Trento,Italy
@@ -308,8 +308,8 @@ York University,Canada
 Aalborg University,Denmark
 Aalto University,Finland
 Bar-Ilan University,Israel
-Binghamton University,State University of New York
-BoÄaziÃ§i University,Turkey
+Binghamton University - State University of New York,United States of America
+Boğaziçi University,Turkey
 Charles Darwin University,Australia
 Charles University in Prague,Czech Republic
 George Mason University,United States of America
@@ -318,7 +318,7 @@ Jagiellonian University,Poland
 Keele University,United Kingdom
 Keio University,Japan
 Lehigh University,United States of America
-LinkÃ¶ping University,Sweden
+Linköping University,Sweden
 National Taiwan University of Science and Technology (Taiwan Tech),Taiwan
 Plymouth University,United Kingdom
 Polytechnic University of Milan,Italy
@@ -334,9 +334,9 @@ University of Ferrara,Italy
 University of Hertfordshire,United Kingdom
 University of Houston,United States of America
 University of Hull,United Kingdom
-University of LiÃ¨ge,Belgium
+University of Liège,Belgium
 University of Manitoba,Canada
-University of Maryland,Baltimore County
+University of Maryland - Baltimore County,United States of America
 University of Modena and Reggio Emilia,Italy
 University of Oklahoma,United States of America
 University of Pisa,Italy
@@ -375,8 +375,8 @@ Massey University,New Zealand
 Michigan Technological University,United States of America
 National Central University,Taiwan
 National Taiwan Ocean University,Taiwan
-National University of Ireland,Galway
-National University of Ireland,Maynooth
+National University of Ireland - Galway,Republic of Ireland
+National University of Ireland - Maynooth,Republic of Ireland
 New Jersey Institute of Technology,United States of America
 New University of Lisbon,Portugal
 Old Dominion University,United States of America
@@ -392,7 +392,7 @@ University of Bari Aldo Moro,Italy
 University of Coimbra,Portugal
 University of Idaho,United States of America
 University of Kent,United Kingdom
-University of Paris North â Paris 13,France
+University of Paris North – Paris 13,France
 University of Salento,Italy
 University of South Australia,Australia
 University of Strathclyde,United Kingdom
@@ -406,11 +406,11 @@ Yuan Ze University,Taiwan
 Paris-Sud University,France
 Joseph Fourier University,France
 Johannes Gutenberg University of Mainz,Germany
-St Georgeâs,University of London
+St George’s - University of London,United Kingdom
 University of Erlangen-Nuremberg,Germany
 Florida Institute of Technology,United States of America
 Indian Institute of Technology Kharagpur,India
-KoÃ§ University,Turkey
+Koç University,Turkey
 Laval University,Canada
 Mines ParisTech,France
 National Research Nuclear University MePhI,Russian Federation
@@ -432,24 +432,24 @@ University of Pavia,Italy
 University of Portsmouth,United Kingdom
 University of Vermont,United States of America
 Indian Institute of Technology Roorkee,India
-King Mongkutâs University of Technology Thonburi,Thailand
+King Mongkut’s University of Technology Thonburi,Thailand
 National Autonomous University of Mexico,Mexico
 Paris Dauphine University,France
 Southern Methodist University,United States of America
 Temple University,United States of America
 University of Duisburg-Essen,Germany
-University of JyvÃ¤skylÃ¤,Finland
+University of Jyväskylä,Finland
 University of KwaZulu-Natal,South Africa
 University of Minho,Portugal
 University of Technology Sydney,Australia
-University of the Andes,Colombia
+University of the Andes - Colombia,Colombia
 University of Vigo,Spain
 Panjab University,India
 University of Cologne,Germany
 University of Nebraska-Lincoln,United States of America
 University of Alaska Fairbanks,United States of America
 Wuhan University of Technology,China
-China Medical University,Taiwan
+China Medical University - Taiwan,Taiwan
 Hanyang University,South Korea
 Indian Institute of Technology Delhi,India
 Indian Institute of Technology Kanpur,India
@@ -460,9 +460,9 @@ University of Navarra,Spain
 University of Rovira i Virgili,Spain
 Scuola Normale Superiore di Pisa,Italy
 Syracuse University,United States of America
-SabancÄ± University,Turkey
+Sabancı University,Turkey
 Technical University of Berlin,Germany
-Federico Santa MarÃ­a Technical University,Chile
+Federico Santa María Technical University,Chile
 University of Bremen,Germany
 University of New Mexico,United States of America
 Indian Institute of Science,India
@@ -481,9 +481,9 @@ University of Rome III,Italy
 University of Seoul,South Korea
 Western Sydney University,Australia
 University of Mannheim,Germany
-Scuola Superiore SantâAnna,Italy
+Scuola Superiore Sant’Anna,Italy
 University of Luxembourg,Luxembourg
-CharitÃ© - UniversitÃ¤tsmedizin Berlin,Germany
+Charité - Universitätsmedizin Berlin,Germany
 Copenhagen Business School,Denmark
 Florida State University,United States of America
 Oregon Health and Science University,United States of America
@@ -496,7 +496,7 @@ University of Bordeaux,France
 James Cook University,Australia
 Justus Liebig University Giessen,Germany
 Saint Louis University,United States of America
-University of Tennessee,Knoxville
+University of Tennessee - Knoxville,United States of America
 Tomsk Polytechnic University,Russian Federation
 University of Greifswald,Germany
 Gwangju Institute of Science and Technology,South Korea
@@ -504,24 +504,24 @@ University of Hohenheim,Germany
 Kazan Federal University,Russian Federation
 Medical College of Wisconsin,United States of America
 University of Naples Federico II,Italy
-Ãrebro University,Sweden
+Örebro University,Sweden
 Technical University of Dortmund,Germany
 Toulouse 1 Capitole University,France
-VÅ B - Technical University of Ostrava,Czech Republic
+VŠB - Technical University of Ostrava,Czech Republic
 University of Cyprus,Cyprus
 University of St Gallen,Switzerland
 Graz University of Technology,Austria
-Instituto Superior TÃ©cnico Lisboa,Portugal
+Instituto Superior Técnico Lisboa,Portugal
 University of Oulu,Finland
-PanthÃ©on-Sorbonne University â Paris 1,France
+Panthéon-Sorbonne University – Paris 1,France
 University of South Dakota,United States of America
-Lille 2 University â Health and Law,France
+Lille 2 University – Health and Law,France
 Verona University,Italy
 American University,United States of America
 Bournemouth University,United Kingdom
 University of Brescia,Italy
 Brno University of Technology,Czech Republic
-Caâ Foscari University of Venice,Italy
+Ca’ Foscari University of Venice,Italy
 University of Cagliari,Italy
 Catholic University of the Sacred Heart,Italy
 City University London,United Kingdom
@@ -543,14 +543,14 @@ University of Nantes,France
 National and Kapodistrian University of Athens,Greece
 National Institute of Applied Sciences of Lyon (INSA Lyon),France
 National Yang-Ming University,Taiwan
-University of NeuchÃ¢tel,Switzerland
+University of Neuchâtel,Switzerland
 University of Nice Sophia Antipolis,France
 The Open University,United Kingdom
 Oxford Brookes University,United Kingdom
 University of Palermo,Italy
 University of Parma,Italy
 RMIT University,Australia
-University of Rome II â Tor Vergata,Italy
+University of Rome II – Tor Vergata,Italy
 University of San Francisco,United States of America
 University of Saskatchewan,Canada
 University of Siena,Italy
@@ -558,14 +558,14 @@ Southern Cross University,Australia
 Tampere University of Technology,Finland
 University of Ulsan,South Korea
 Ulster University,United Kingdom
-UniversitÃ© du QuÃ©bec Ã  MontrÃ©al,Canada
+Université du Québec à Montréal,Canada
 Universiti Teknologi Malaysia,Malaysia
 University of Urbino Carlo Bo,Italy
 Xiamen University,China
 American University of Beirut,Lebanon
 Amirkabir University of Technology,Iran
 University of Arkansas,United States of America
-BabeÅ-Bolyai University,Romania
+Babeş-Bolyai University,Romania
 University of the Basque Country,Spain
 Bauman Moscow State Technical University,Russian Federation
 Ben-Gurion University of the Negev,Israel
@@ -606,7 +606,7 @@ Oklahoma State University,United States of America
 Osaka City University,Japan
 Otto von Guericke University of Magdeburg,Germany
 University of Oviedo,Spain
-PalackÃ½ University in Olomouc,Czech Republic
+Palacký University in Olomouc,Czech Republic
 Pontifical Catholic University of Rio de Janeiro (PUC-Rio),Brazil
 Portland State University,United States of America
 University of Pretoria,South Africa
@@ -618,7 +618,7 @@ University of Salamanca,Spain
 University of Santiago de Compostela,Spain
 Semmelweis University,Hungary
 University of Seville,Spain
-UniversitÃ© de Sherbrooke,Canada
+Université de Sherbrooke,Canada
 Soochow University,China
 South China University of Technology,China
 Tallinn University of Technology,Estonia
@@ -630,12 +630,12 @@ Tongji University,China
 University of Tulsa,United States of America
 United Arab Emirates University,United Arab Emirates
 University of Wisconsin-Milwaukee,United States of America
-Xiâan Jiaotong University,China
-University of A CoruÃ±a,Spain
+Xi’an Jiaotong University,China
+University of A Coruña,Spain
 Adam Mickiewicz University,Poland
 AGH University of Science and Technology,Poland
 Ajou University,South Korea
-University of AlcalÃ¡,Spain
+University of Alcalá,Spain
 Alexandru Ioan Cuza University,Romania
 Aligarh Muslim University,India
 American University of Sharjah,United Arab Emirates
@@ -644,29 +644,29 @@ Anadolu University,Turkey
 Andhra University,India
 University of Antioquia,Colombia
 Aristotle University of Thessaloniki,Greece
-Asia University,Taiwan
+Asia University - Taiwan,Taiwan
 Athens University of Economics and Business,Greece
 Auckland University of Technology,New Zealand
 Austral University of Chile,Chile
 Beijing Institute of Technology,China
 Belarusian State University,Belarus
 University of Belgrade,Serbia
-Birla Institute of Technology and Science,Pilani
+Birla Institute of Technology and Science - Pilani,India
 University of Bradford,United Kingdom
-University of BrasÃ­lia,Brazil
+University of Brasília,Brazil
 University of Brighton,United Kingdom
 University of Bucharest,Romania
 Budapest University of Technology and Economics,Hungary
 Cairo University,Egypt
 University of Calcutta,India
-California State University,Long Beach
+California State University - Long Beach,United States of America
 Capital Medical University,China
 University of Castilla-La Mancha,Spain
 University of Central Lancashire,United Kingdom
 University of Cergy-Pontoise,France
 Chang Gung University,Taiwan
 Carlos III University of Madrid,Spain
-University of Chemistry and Technology,Prague
+University of Chemistry and Technology - Prague,Czech Republic
 Chiang Mai University,Thailand
 Chiba University,Japan
 China University of Geosciences (Wuhan),China
@@ -686,19 +686,19 @@ University of Dhaka,Bangladesh
 Dublin Institute of Technology,Republic of Ireland
 Ehime University,Japan
 University of Electronic Science and Technology of China,China
-EÃ¶tvÃ¶s LorÃ¡nd University,Hungary
+Eötvös Loránd University,Hungary
 Erciyes University,Turkey
 Federal University of Bahia,Brazil
 Federal University of Minas Gerais,Brazil
-Federal University of ParanÃ¡ (UFPR),Brazil
+Federal University of Paraná (UFPR),Brazil
 Federal University of Rio Grande do Sul,Brazil
 Federal University of Santa Catarina,Brazil
-Federal University of SÃ£o Carlos,Brazil
-Federal University of ViÃ§osa,Brazil
+Federal University of São Carlos,Brazil
+Federal University of Viçosa,Brazil
 Federal University of Lavras,Brazil
 Feng Chia University,Taiwan
 Fu Jen Catholic University,Taiwan
-GdaÅsk University of Technology,Poland
+Gdańsk University of Technology,Poland
 University of Ghana,Ghana
 Gifu University,Japan
 Glasgow Caledonian University,United Kingdom
@@ -725,7 +725,7 @@ Kumamoto University,Japan
 Kyungpook National University,South Korea
 Kyushu Institute of Technology,Japan
 University of Latvia,Latvia
-Lille 1 University â Science and Technology,France
+Lille 1 University – Science and Technology,France
 University of Lincoln,United Kingdom
 University of Ljubljana,Slovenia
 Miami University,United States of America
@@ -738,7 +738,7 @@ National Chengchi University,Taiwan
 National Chung Cheng University,Taiwan
 National Chung Hsing University,Taiwan
 National Taipei University of Technology,Taiwan
-National University of CÃ³rdoba,Argentina
+National University of Córdoba,Argentina
 National University of Science and Technology (MISiS),Russian Federation
 National University of Sciences and Technology,Pakistan
 Niigata University,Japan
@@ -751,20 +751,20 @@ Ohio University,United States of America
 Okayama University,Japan
 Osaka Prefecture University,Japan
 University of Pardubice,Czech Republic
-Paris-Sorbonne University â Paris 4,France
+Paris-Sorbonne University – Paris 4,France
 University of Patras,Greece
-University of PÃ©cs,Hungary
-Pontifical Catholic University of ParanÃ¡,Brazil
+University of Pécs,Hungary
+Pontifical Catholic University of Paraná,Brazil
 Pontifical Catholic University of Rio Grande do Sul (PUCRS),Brazil
-Pontifical Catholic University of ValparaÃ­so,Chile
+Pontifical Catholic University of Valparaíso,Chile
 Prince of Songkla University,Thailand
 Qatar University,Qatar
 Rio de Janeiro State University (UERJ),Brazil
 Rochester Institute of Technology,United States of America
 Saitama University,Japan
 University of Salford,United Kingdom
-University of Santiago,Chile (USACH)
-SÃ£o Paulo State University (UNESP),Brazil
+University of Santiago - Chile (USACH),Chile
+São Paulo State University (UNESP),Brazil
 Savitribai Phule Pune University,India
 University of Science and Technology Beijing,China
 Sejong University,South Korea
@@ -810,10 +810,10 @@ Vilnius University,Lithuania
 Warsaw University of Technology,Poland
 University of West Bohemia,Czech Republic
 University of the West of England,United Kingdom
-West University of TimiÅoara,Romania
+West University of Timişoara,Romania
 University of Westminster,United Kingdom
 Xidian University,China
 Yeungnam University,South Korea
-YÄ±ldÄ±z Technical University,Turkey
+Yıldız Technical University,Turkey
 Yokohama City University,Japan
 Yokohama National University,Japan

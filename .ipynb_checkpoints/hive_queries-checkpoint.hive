@@ -1,0 +1,74 @@
+
+--- TABLE 1 ---
+
+DROP TABLE IF EXISTS cwur_cleaned;
+DROP TABLE IF EXISTS times_cleaned;
+
+CREATE EXTERNAL TABLE IF NOT EXISTS cwur_cleaned (
+    world_rank INT,
+    institution STRING,
+    country STRING,
+    national_rank INT,
+    quality_of_education DOUBLE,
+    alumni_employment DOUBLE,
+    quality_of_faculty DOUBLE,
+    publications DOUBLE,
+    influence DOUBLE,
+    citations DOUBLE,
+    broad_impact DOUBLE,
+    patents DOUBLE,
+    score DOUBLE,
+    year INT
+)
+ROW FORMAT DELIMITED
+FIELDS TERMINATED BY ","
+LINES TERMINATED BY "\n"
+STORED AS TEXTFILE;
+
+
+LOAD DATA INPATH '/user/hive/2025-csc-1109/cleaned_cwur'
+OVERWRITE INTO TABLE cwur_cleaned;
+
+
+
+
+--- TABLE: times_cleaned ---
+-- Assuming you already have a Hive table like this:
+
+CREATE EXTERNAL TABLE IF NOT EXISTS times_cleaned (
+    world_rank INT,
+    university_name STRING,
+    country STRING,
+    teaching DOUBLE,
+    international DOUBLE,
+    research DOUBLE,
+    citations DOUBLE,
+    income DOUBLE,
+    total_score DOUBLE,
+    num_students INT,
+    international_students STRING,
+    year INT,
+    avg_rank DOUBLE
+)
+ROW FORMAT DELIMITED
+FIELDS TERMINATED BY ","
+LINES TERMINATED BY "\n"
+STORED AS TEXTFILE;
+
+LOAD DATA INPATH '/user/hive/2025-csc-1109/cleaned_times'
+OVERWRITE INTO TABLE times_cleaned;
+
+------------------------------------------
+------       QUERIES                ------
+------------------------------------------
+
+--- QUERY 1 ---
+--- Average university score for country in cwur ratings ---
+
+SELECT country, AVG(score) AS avg_score
+FROM cwur_cleaned
+GROUP BY country
+ORDER BY avg_score DESC
+LIMIT 10;
+
+
