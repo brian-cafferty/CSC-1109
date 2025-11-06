@@ -37,8 +37,15 @@ times_querying = FOREACH times GENERATE world_rank, university_name, country, te
                citations, income, (float)total_score AS total_score, num_students, international_students, year, avg_rank;
 STORE times_querying INTO 'CleanOutputs/querying' USING org.apache.pig.piggybank.storage.CSVExcelStorage(',');
 
------query 1
+
+
 -----------------
+-----Queries-----
+-----------------
+
+--- QUERY 1 ---
+-- Top 10 universities by number of international students in times ratings --
+
 grouped_cwur = GROUP cwur_querying BY country;
 
 avg_scores = FOREACH grouped_cwur GENERATE 
@@ -52,8 +59,9 @@ USING org.apache.pig.piggybank.storage.CSVExcelStorage(',');
 cwur_queried = LIMIT ordered_avg_scores_cwur 10;
 DUMP cwur_queried;
 
+--- QUERY 2 ---
+--- Average university score for country in cwur ratings ---
 
-----query 2
 times_int_students = FOREACH times_querying GENERATE
     university_name,
     ROUND(num_students * (float)REPLACE(TRIM(international_students), '%', '') / 100.0) AS num_international_students;
@@ -66,7 +74,6 @@ uni_int_students = FOREACH grouped_by_uni GENERATE
 
 top_uni = LIMIT (ORDER uni_int_students BY max_int_students DESC) 10;
 
--- Step 5: Store and dump
 STORE top_uni INTO 'CleanOutputs/top10_int_students' USING org.apache.pig.piggybank.storage.CSVExcelStorage(',');
 DUMP top_uni;
 

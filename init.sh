@@ -1,5 +1,3 @@
-
-
 hdfs dfs -mkdir -p /user/hive/2025-csc-1109/cleaned_cwur
 hdfs dfs -mkdir -p /user/hive/2025-csc-1109/cleaned_schools
 hdfs dfs -mkdir -p /user/hive/2025-csc-1109/cleaned_shanghai

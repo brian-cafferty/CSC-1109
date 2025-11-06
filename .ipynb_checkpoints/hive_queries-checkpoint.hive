@@ -71,4 +71,14 @@ GROUP BY country
 ORDER BY avg_score DESC
 LIMIT 10;
 
+--- QUERY 2 ---
+--- Top 10 universities by number of international students in times ratings ---
+
+SELECT
+    university_name,
+    MAX(ROUND(num_students * CAST(REPLACE(TRIM(international_students), '%', '') AS DOUBLE) / 100)) AS max_int_students
+FROM times_cleaned
+GROUP BY university_name
+ORDER BY max_int_students DESC
+LIMIT 10;
 
