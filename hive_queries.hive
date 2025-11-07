@@ -70,7 +70,7 @@ OVERWRITE INTO TABLE joined_universities;
 ------------------------------------------
 
 ------- QUERY 1 -------
---- Which country has the highest university score for country in cwur ratings ---
+--- Which country has the highest university score for a country in cwur ratings? ---
 --See which countries, by grouping by country, has the overall highest average rating, by Centre for world university rankings.
 
 SELECT
@@ -86,7 +86,7 @@ LIMIT 10;
 
 
 ------- QUERY 2 -------
--- What are the top 10 universities by number of international students in times ratings --
+-- What are the top 10 universities by number of international students in times ratings? --
 --It'll be interesting to see if any of the highest ranked colleges have alot of internation students.
 --This is got by multiplying num_of_students by internation students. This is a percentage but I've removed the '%'. Divide this by 100 to get num_international_students.
 SELECT
@@ -105,7 +105,7 @@ LIMIT 10;
 ------------------------------------------
 
 ------- COMPLEX QUERY 1 -------
---- What is the average total score for universitys across the 3 lists, grouped by country ---
+--- What is the average total score for universitys across the 3 lists, grouped by country?---
 
 --This uses the joined table to find the average score combined for each country. It also included the count of universities to take into consideration--
 SELECT
@@ -119,7 +119,7 @@ LIMIT 10;
 
 
 ------- COMPLEX QUERY 2 -------
---How did the top ranked Universities in 2025 rank in previous years---
+--How did the top ranked Universities in 2025 rank in previous years?---
 --Comparing scores of the joined dataset to the 3 highest ranked Universities in 2025. Ordered by which year got the highest average score--
 -- Shows us the perfomance of particular uni's over an extended period--
 
@@ -142,7 +142,7 @@ ORDER BY
 
 ------- COMPLEX QUERY 3 -------
 
---Which Universities had the highest overall drop in score from 2014 to 2015 in cwur dataset. --
+--Which Universities had the highest overall drop in score from 2014 to 2015 in cwur dataset? --
 
 
 SELECT
