@@ -1,55 +1,35 @@
+------------------------------------------
+------       QUERIES                ------
+------------------------------------------
 
---- TABLE 1 ---
 
+--Drop saved data when rerunning script
 DROP TABLE IF EXISTS cwur_cleaned;
 DROP TABLE IF EXISTS times_cleaned;
+DROP TABLE IF EXISTS shanghai_cleaned;
+
+--- TABLE 1 ---
+--Create a table with the listed columns below for each dataset.
 
 CREATE EXTERNAL TABLE IF NOT EXISTS cwur_cleaned (
-    world_rank INT,
-    institution STRING,
-    country STRING,
-    national_rank INT,
-    quality_of_education DOUBLE,
-    alumni_employment DOUBLE,
-    quality_of_faculty DOUBLE,
-    publications DOUBLE,
-    influence DOUBLE,
-    citations DOUBLE,
-    broad_impact DOUBLE,
-    patents DOUBLE,
-    score DOUBLE,
-    year INT
-)
+    world_rank INT, institution STRING, country STRING, national_rank INT, quality_of_education DOUBLE, alumni_employment DOUBLE,
+    quality_of_faculty DOUBLE, publications DOUBLE, influence DOUBLE, citations DOUBLE, broad_impact DOUBLE, patents DOUBLE,
+    score DOUBLE, year INT)
 ROW FORMAT DELIMITED
 FIELDS TERMINATED BY ","
 LINES TERMINATED BY "\n"
 STORED AS TEXTFILE;
 
-
+--Read in hadoop files created by init.sh file and overwrite it into the the table defined (cwur_cleaned) here for exmaple
 LOAD DATA INPATH '/user/hive/2025-csc-1109/cleaned_cwur'
 OVERWRITE INTO TABLE cwur_cleaned;
 
 
-
-
---- TABLE: times_cleaned ---
--- Assuming you already have a Hive table like this:
+--- TABLE 2 ---
 
 CREATE EXTERNAL TABLE IF NOT EXISTS times_cleaned (
-    world_rank INT,
-    university_name STRING,
-    country STRING,
-    teaching DOUBLE,
-    international DOUBLE,
-    research DOUBLE,
-    citations DOUBLE,
-    income DOUBLE,
-    total_score DOUBLE,
-    num_students INT,
-    international_students STRING,
-    year INT,
-    avg_rank DOUBLE
-)
+    world_rank INT, university_name STRING, country STRING, teaching DOUBLE, international DOUBLE, research DOUBLE, citations DOUBLE,
+    income DOUBLE, total_score DOUBLE, num_students INT, international_students STRING, year INT, avg_rank DOUBLE)
 ROW FORMAT DELIMITED
 FIELDS TERMINATED BY ","
 LINES TERMINATED BY "\n"
@@ -58,27 +38,126 @@ STORED AS TEXTFILE;
 LOAD DATA INPATH '/user/hive/2025-csc-1109/cleaned_times'
 OVERWRITE INTO TABLE times_cleaned;
 
+--- TABLE 3 ---
+
+CREATE EXTERNAL TABLE IF NOT EXISTS shanghai_cleaned (
+    world_rank INT,	university_name	STRING, national_rank INT, total_score DOUBLE, alumni DOUBLE,
+    award DOUBLE, hici DOUBLE, ns DOUBLE, pub DOUBLE, pcp DOUBLE, year INT)
+ROW FORMAT DELIMITED
+FIELDS TERMINATED BY ","
+LINES TERMINATED BY "\n"
+STORED AS TEXTFILE;
+
+LOAD DATA INPATH '/user/hive/2025-csc-1109/cleaned_shanghai'
+OVERWRITE INTO TABLE shanghai_cleaned;
+
+--- TABLE 4 (JOINED) ---
+-- Create a table for the joined dataset
+CREATE EXTERNAL TABLE IF NOT EXISTS joined_universities (
+    university_name STRING, country STRING, cwur_score DOUBLE, shanghai_score DOUBLE, times_score DOUBLE,
+    international_index DOUBLE, num_students INT, intl_students_pct DOUBLE, year INT)
+ROW FORMAT DELIMITED
+FIELDS TERMINATED BY ','
+LINES TERMINATED BY '\n'
+STORED AS TEXTFILE;
+
+--Read in from hadoop again from the joined directory, containing our joined dataset and overwrite it into the joined_universities table.
+LOAD DATA INPATH '/user/hive/2025-csc-1109/joined'
+OVERWRITE INTO TABLE joined_universities;
+
 ------------------------------------------
 ------       QUERIES                ------
 ------------------------------------------
 
---- QUERY 1 ---
---- Average university score for country in cwur ratings ---
+------- QUERY 1 -------
+--- Which country has the highest university score for country in cwur ratings ---
+--See which countries, by grouping by country, has the overall highest average rating, by Centre for world university rankings.
 
-SELECT country, AVG(score) AS avg_score
-FROM cwur_cleaned
-GROUP BY country
-ORDER BY avg_score DESC
+SELECT
+    country,
+    AVG(score) AS avg_score
+FROM
+    cwur_cleaned
+GROUP BY
+    country
+ORDER BY
+    avg_score DESC
 LIMIT 10;
 
---- QUERY 2 ---
---- Top 10 universities by number of international students in times ratings ---
 
+------- QUERY 2 -------
+-- What are the top 10 universities by number of international students in times ratings --
+--It'll be interesting to see if any of the highest ranked colleges have alot of internation students.
+--This is got by multiplying num_of_students by internation students. This is a percentage but I've removed the '%'. Divide this by 100 to get num_international_students.
 SELECT
     university_name,
     MAX(ROUND(num_students * CAST(REPLACE(TRIM(international_students), '%', '') AS DOUBLE) / 100)) AS max_int_students
-FROM times_cleaned
-GROUP BY university_name
-ORDER BY max_int_students DESC
+FROM
+    times_cleaned
+GROUP BY
+    university_name
+ORDER BY
+    max_int_students DESC
 LIMIT 10;
 
+------------------------------------------
+------      COMPLEX QUERIES         ------
+------------------------------------------
+
+------- COMPLEX QUERY 1 -------
+--- What is the average total score for universitys across the 3 lists, grouped by country ---
+
+--This uses the joined table to find the average score combined for each country. It also included the count of universities to take into consideration--
+SELECT
+    country,
+    AVG(cwur_score + shanghai_score + times_score) AS avg_combined_score,
+    COUNT(university_name) AS num_universities
+FROM joined_universities
+GROUP BY country
+ORDER BY num_universities DESC
+LIMIT 10;
+
+
+------- COMPLEX QUERY 2 -------
+--How did the top ranked Universities in 2025 rank in previous years---
+--Comparing scores of the joined dataset to the 3 highest ranked Universities in 2025. Ordered by which year got the highest average score--
+-- Shows us the perfomance of particular uni's over an extended period--
+
+SELECT
+    year,
+    university_name,
+    cwur_score,
+    shanghai_score,
+    times_score,
+    ROUND((cwur_score + shanghai_score + times_score) / 3, 2) AS avg_score_all_sources
+FROM
+    joined_universities
+WHERE
+    LOWER(TRIM(university_name)) LIKE '%harvard%'
+    OR LOWER(TRIM(university_name)) LIKE '%stanford%'
+    OR LOWER(TRIM(university_name)) LIKE '%cambridge'
+ORDER BY
+    avg_score_all_sources DESC;
+
+
+------- COMPLEX QUERY 3 -------
+
+--Which Universities had the highest overall drop in score from 2014 to 2015 in cwur dataset. --
+
+
+SELECT
+    cwur_2014.institution,
+    cwur_2014.score AS score_2014,
+    cwur_2015.score AS score_2015,
+    (cwur_2015.score - cwur_2014.score) AS score_change
+FROM
+    cwur_cleaned cwur_2014
+JOIN
+    cwur_cleaned cwur_2015
+    ON cwur_2014.institution = cwur_2015.institution
+WHERE
+    cwur_2014.year = 2014
+    AND cwur_2015.year = 2015
+ORDER BY
+    score_change ASC
+LIMIT 10;

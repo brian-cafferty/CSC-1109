@@ -1,16 +1,14 @@
+--Drop saved data when rerunning script
 fs -rm -f -r -R CleanOutputs/joined;
-fs -rm -f -r -R CleanOutputs/unmatched;
 fs -rm -r -f CleanOutputs/querying;
 fs -rm -r -f CleanOutputs/cwur_avg_score;
-fs -rm -r -f CleanOutputs/shanghai_country_joined;
-fs -rm -r -f CleanOutputs/shanghai_avg_score;
-fs -rm -r -f CleanOutputs/times_avg_score;
-fs -rm -r -f CleanOutputs/shanghai_top100_per_year;
 fs -rm -r -f CleanOutputs/querying;
-fs -rm -r -f CleanOutputs/times_top100_per_year;
-fs -rm -r -f CleanOutputs/top10_score_comparison;
-fs -rm -r -f CleanOutputs/top3_universities_2005;
 fs -rm -r -f CleanOutputs/top10_int_students;
+
+
+
+--Read in all 4 files from Cleanoutputs.
+
 
 cwur = LOAD 'CleanOutputs/cleaned_cwur/part-m-00000' USING org.apache.pig.piggybank.storage.CSVExcelStorage(',')
        AS (world_rank:int, institution:chararray, country:chararray, national_rank:int, quality_of_education:float,
@@ -28,29 +26,43 @@ times = LOAD 'CleanOutputs/cleaned_times/part-m-00000' USING org.apache.pig.pigg
         AS (world_rank:int, university_name:chararray, country:chararray, teaching:float, international:float, research:float,
         citations:float, income:float, total_score:float, num_students:int, international_students:chararray, year:int, avg_rank:float);
 
+---------------
+--- Joining ---
+---------------
 
-cwur_querying = FOREACH cwur GENERATE world_rank, institution, country, national_rank, quality_of_education, alumni_employment,
-               quality_of_faculty, publications, influence, citations, broad_impact, patents, score, year;
-STORE cwur_querying INTO 'CleanOutputs/querying' USING org.apache.pig.piggybank.storage.CSVExcelStorage(',');
+/*
+--Joined cwur and shanghai on uni name and year. This allows shanghai to now have countries related to its Universities.
+*/
+cwur_shanghai = JOIN cwur BY (LOWER(TRIM(institution)), year),
+                      shanghai BY (LOWER(TRIM(university_name)), year);
 
-times_querying = FOREACH times GENERATE world_rank, university_name, country, teaching, international, research,
-               citations, income, (float)total_score AS total_score, num_students, international_students, year, avg_rank;
-STORE times_querying INTO 'CleanOutputs/querying' USING org.apache.pig.piggybank.storage.CSVExcelStorage(',');
+--Joined the result with Times on year and uni name again
+cwur_shanghai_times = JOIN cwur_shanghai BY (cwur::institution, cwur::year),
+                           times BY (university_name, year);
 
+-- Joined clean is cwur, shanghai and times combined. Joined clean reads in the columns we want from each of the individual datasets. Replace '%' in times:international_students with ''.
+joined_clean = FOREACH cwur_shanghai_times GENERATE
+    cwur::institution AS university_name, cwur::country AS country, cwur::score AS cwur_score, shanghai::total_score AS shanghai_score,
+    times::total_score AS times_score, times::international AS international_index, times::num_students AS num_students,
+    REPLACE(TRIM(times::international_students), '%', '') AS intl_students_pct, cwur::year AS year;
 
+-- Store joined_clean in CleanOutputs/joined so it can be used in hive later also.
+STORE joined_clean INTO 'CleanOutputs/joined' USING org.apache.pig.piggybank.storage.CSVExcelStorage(',');
 
 -----------------
 -----Queries-----
 -----------------
 
---- QUERY 1 ---
--- Top 10 universities by number of international students in times ratings --
+--Dump allows us to see the output of the query in the command line, so we can screenshot it and test results.
 
-grouped_cwur = GROUP cwur_querying BY country;
+--- QUERY 1 ---
+--- Which country has the highest university score for country in cwur ratings ---
+--See which countries, by grouping by country, has the overall highest average rating, by Centre for world university rankings.
+grouped_cwur = GROUP cwur BY country;
 
 avg_scores = FOREACH grouped_cwur GENERATE 
                  group AS country,
-                 AVG(cwur_querying.score) AS avg_score;
+                 AVG(cwur.score) AS avg_score;
 
 ordered_avg_scores_cwur = ORDER avg_scores BY avg_score DESC;
 
@@ -59,10 +71,13 @@ USING org.apache.pig.piggybank.storage.CSVExcelStorage(',');
 cwur_queried = LIMIT ordered_avg_scores_cwur 10;
 DUMP cwur_queried;
 
---- QUERY 2 ---
---- Average university score for country in cwur ratings ---
 
-times_int_students = FOREACH times_querying GENERATE
+
+--- QUERY 2 ---
+-- What are the top 10 universities by number of international students in times ratings --
+--It'll be interesting to see if any of the highest ranked colleges have alot of internation students.
+--This is got by multiplying num_of_students by internation students. This is a percentage but I've removed the '%'. Divide this by 100 to get num_international_students.
+times_int_students = FOREACH times GENERATE
     university_name,
     ROUND(num_students * (float)REPLACE(TRIM(international_students), '%', '') / 100.0) AS num_international_students;
 
@@ -74,27 +89,5 @@ uni_int_students = FOREACH grouped_by_uni GENERATE
 
 top_uni = LIMIT (ORDER uni_int_students BY max_int_students DESC) 10;
 
--- Step 5: Store and dump
 STORE top_uni INTO 'CleanOutputs/top10_int_students' USING org.apache.pig.piggybank.storage.CSVExcelStorage(',');
 DUMP top_uni;
-
-
---------------------------------------
---- SHANGHAI & School_Country JOIN ---
---------------------------------------
-
---joined = JOIN shanghai BY university_name, school BY school_name;
-
---shanghai_country = FOREACH joined GENERATE
---    shanghai::world_rank AS world_rank,
---    shanghai::university_name AS university_name,
---    school::country AS country,
---    shanghai::total_score AS total_score,
---    shanghai::avg_rank AS avg_rank,
---    (int)shanghai::year AS year;  -- ensure consistent type (int)
-
---STORE shanghai_country INTO 'CleanOutputs/shanghai_country_joined'
---USING org.apache.pig.piggybank.storage.CSVExcelStorage(',');
-
-
-

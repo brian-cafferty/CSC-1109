@@ -1,13 +1,50 @@
+--Register piggybankjar for storing
 REGISTER '/opt/pig/contrib/piggybank/java/piggybank.jar';
 
+--Drop saved data when rerunning script
 fs -mkdir -p /lab/2025-csc-1109/CleanOutputs/
 fs -rm -r -f /lab/2025-csc-1109/CleanOutputs/cleaned_schools
 fs -rm -r -f /lab/2025-csc-1109/CleanOutputs/cleaned_shanghai
 fs -rm -r -f /lab/2025-csc-1109/CleanOutputs/cleaned_cwur
 fs -rm -r -f /lab/2025-csc-1109/CleanOutputs/cleaned_times
 
+--Patricular values in 'university_name' or 'institution' had commas included in the string. Splitting the columns on ',' proved an issue, which I could not solve after multiples hours of research on regex and CSV storaging. I manually replaced ',' with '-' in the CSV files before reading in.
+
+/*
+    Process for cleaning schools:
+    1 : Load in data using 'PigStorage()'.
+    2: Remove header using a filter
+    3. Replace any "" in the columns with ''
+    4. Store into CleanOutputs
+
+    Process for cleaning shanghai:
+    1 : Load in data using 'PigStorage()'.
+    2: Remove header using a filter
+    3. Replace any "" in the columns with ''
+    4. Any values in columns with NULL or '-' replace with 0.0
+    5. Created avg_rank column, since the world_rank on some data was '200-301'.
+    6. Store into CleanOutputs
+
+    Process for cleaning shanghai:
+    1 : Load in data using 'PigStorage()'.
+    2: Remove header using a filter
+    3. Replace any "" in the columns with ''
+    4. Any values in columns with NULL or '-' replace with 0.0
+    5. Created avg_rank column, since the world_rank on some data was '200-301'.
+    6. Store into CleanOutputs
+
+    Process for cleaning shanghai:
+    1 : Load in data using 'PigStorage()'.
+    2: Remove header using a filter
+    3. Replace any "" in the columns with ''
+    4. Any values in columns with NULL or '-' replace with 0.0
+    5. Created avg_rank column, since the world_rank on some data was '200-301'.
+    6. Store into CleanOutputs
+*/
+
+
 -- ==============================================================
--- 1. school_and_country_table.csv
+-- 1. school_and_country.csv
 -- ==============================================================
 schools = LOAD '/lab/2025-csc-1109/Data2/school_and_country.csv' USING PigStorage(',')
           AS (school_name:chararray, country:chararray);
@@ -21,11 +58,11 @@ schools_clean = FOREACH schools_f GENERATE
 STORE schools_clean INTO '/lab/2025-csc-1109/CleanOutputs/cleaned_schools' USING PigStorage(',');
 
 -- ==============================================================
--- 2. shanghaiData.csv (ROBUST, NO INTERMEDIATE STORE/LOAD)
+-- 2. shanghai.csv
 -- ==============================================================
 shanghai = LOAD '/lab/2025-csc-1109/Data2/shanghai.csv' USING PigStorage(',')
-    AS (world_rank:chararray, university_name:chararray, national_rank:chararray, 
-        total_score:chararray, alumni:chararray, award:chararray, hici:chararray, 
+    AS (world_rank:chararray, university_name:chararray, national_rank:chararray,
+        total_score:chararray, alumni:chararray, award:chararray, hici:chararray,
         ns:chararray, pub:chararray, pcp:chararray, year:chararray);
 
 shanghai_no_header = FILTER shanghai BY world_rank != 'world_rank';
@@ -50,7 +87,7 @@ shanghai_clean = FOREACH shanghai_f GENERATE
 STORE shanghai_clean INTO '/lab/2025-csc-1109/CleanOutputs/cleaned_shanghai' USING PigStorage(',');
 
 -- ==============================================================
--- 3. cwurData.csv
+-- 3. cwur.csv
 -- ==============================================================
 cwur = LOAD '/lab/2025-csc-1109/Data2/cwur.csv'
     USING org.apache.pig.piggybank.storage.CSVExcelStorage(',', 'NO_MULTILINE', 'NOCHANGE')
@@ -87,9 +124,9 @@ STORE cwur_clean INTO '/lab/2025-csc-1109/CleanOutputs/cleaned_cwur'
 
 
 -- ==========================
--- 4. timesData.csv
+-- 4. times.csv
 -- ==========================
-times = LOAD '/lab/2025-csc-1109/Data2/times.csv' 
+times = LOAD '/lab/2025-csc-1109/Data/times.csv'
         USING org.apache.pig.piggybank.storage.CSVExcelStorage()
         AS (world_rank:chararray, university_name:chararray, country:chararray,teaching:chararray, 
             international:chararray, research:chararray, citations:chararray, income:chararray, 
@@ -104,19 +141,19 @@ times_clean = FOREACH times_f GENERATE
     (world_rank is null OR TRIM(world_rank) == '' ? 0 : (int)world_rank) AS world_rank,
     TRIM(university_name) AS university_name,
     (country IS NULL OR TRIM(country) == '' ? 'Unknown' : country) AS country,
-    (teaching is null OR TRIM(teaching) == '' ? 0.0 : (float)teaching) AS teaching,
-    (international is null OR TRIM(international) == '' ? 0.0 : (float)international) AS international,
-    (research is null OR TRIM(research) == '' ? 0.0 : (float)research) AS research,
-    (citations is null OR TRIM(citations) == '' ? 0.0 : (float)citations) AS citations,
-    (income is null OR TRIM(income) == '' ? 0.0 : (float)income) AS income,
-    (total_score is null OR TRIM(total_score) == '' ? 0.0 : (float)total_score) AS total_score,
-    (num_students is null OR TRIM(num_students) == '' ? 0 : (int)REPLACE(TRIM(num_students), ',', '')) AS num_students,
-    (international_students is null OR TRIM(international_students) == '' ? 0 : (int)REPLACE(TRIM(international_students), '%', '')) AS 
-    international_students,
-    (year is null OR TRIM(year) == '' ? 0 : (int)year) AS year,
+    (teaching is null OR TRIM(teaching) == '' OR TRIM(teaching) == '-' ? 0.0 : (float)teaching) AS teaching,
+    (international is null OR TRIM(international) == '' OR TRIM(international) == '-' ? 0.0 : (float)international) AS international,
+    (research is null OR TRIM(research) == '' OR TRIM(research) == '-' ? 0.0 : (float)research) AS research,
+    (citations is null OR TRIM(citations) == '' OR TRIM(citations) == '-' ? 0.0 : (float)citations) AS citations,
+    (income is null OR TRIM(income) == '' OR TRIM(income) == '-' ? 0.0 : (float)income) AS income,
+    (total_score is null OR TRIM(total_score) == '' OR TRIM(total_score) == '-' ? 0.0 : (float)total_score) AS total_score,
+    (num_students is null OR TRIM(num_students) == '' OR TRIM(num_students) == '-' ? 0 : (int)REPLACE(TRIM(num_students), ',', '')) AS num_students,
+    (international_students is null OR TRIM(international_students) == '' OR TRIM(international_students) == '-' ? 0 : 
+    (int)REPLACE(TRIM(international_students), '%', '')) AS international_students,
+    (year is null OR TRIM(year) == '' OR TRIM(year) == '-' ? 0 : (int)year) AS year,
     (world_rank MATCHES '.*-.*' ?
-        ((float)( (int)TRIM((chararray)STRSPLIT(TRIM(world_rank),'-').$0) + 
-        (int)TRIM((chararray)STRSPLIT(TRIM(world_rank),'-').$1) ) / 2.0F) :
+        ((float)((int)TRIM((chararray)STRSPLIT(TRIM(world_rank),'-').$0) + 
+        (int)TRIM((chararray)STRSPLIT(TRIM(world_rank),'-').$1)) / 2.0F) :
         (float)TRIM(world_rank)) AS avg_rank: float;
 
 STORE times_clean INTO '/lab/2025-csc-1109/CleanOutputs/cleaned_times' USING PigStorage(',');

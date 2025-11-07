@@ -1,0 +1,553 @@
+Boston College,USA,46.06,0.0,50.0,54.4,13216,19,2014
+Boston College,USA,45.65,0.0,52.5,54.6,13216,19,2015
+Duke University,USA,58.37,35.2,77.4,46.9,15172,17,2012
+Duke University,USA,57.72,38.1,81.2,45.8,15172,17,2013
+Duke University,USA,63.56,38.4,79.3,50.0,15172,17,2014
+Duke University,USA,61.55,38.0,79.9,50.5,15172,17,2015
+Lund University,Sweden,50.34,0.0,51.1,67.4,28251,15,2014
+Lund University,Sweden,49.75,0.0,52.9,70.1,28251,15,2015
+Mines ParisTech,France,48.81,0.0,44.9,58.7,1283,22,2014
+Mines ParisTech,France,50.34,0.0,0.0,58.7,1283,22,2015
+Rice University,USA,48.76,25.1,59.0,39.7,6333,26,2012
+Rice University,USA,44.53,24.9,62.0,59.0,6333,26,2013
+Rice University,USA,50.94,26.7,59.8,67.7,6333,26,2014
+Rice University,USA,49.73,26.0,59.8,70.8,6333,26,2015
+Yale University,USA,79.14,54.8,89.1,55.5,11751,20,2012
+Yale University,USA,78.83,55.4,89.2,54.7,11751,20,2013
+Yale University,USA,88.11,55.2,87.4,57.6,11751,20,2014
+Yale University,USA,86.61,54.5,87.5,59.8,11751,20,2015
+York University,Canada,45.55,0.0,0.0,55.3,48007,9,2014
+Aalto University,Finland,45.58,0.0,0.0,64.3,16099,17,2014
+Aalto University,Finland,45.1,0.0,0.0,59.4,16099,17,2015
+Brown University,USA,47.91,29.0,65.6,33.4,8653,19,2012
+Brown University,USA,46.43,28.8,68.9,36.9,8653,19,2013
+Brown University,USA,52.92,27.4,63.2,37.7,8653,19,2014
+Brown University,USA,52.01,27.0,64.1,37.0,8653,19,2015
+Emory University,USA,45.47,0.0,57.4,37.3,12338,18,2012
+Emory University,USA,53.01,0.0,56.1,42.4,12338,18,2014
+Emory University,USA,51.85,0.0,55.5,42.9,12338,18,2015
+Fudan University,China,48.14,0.0,0.0,37.9,32175,11,2014
+Fudan University,China,47.56,0.0,46.2,37.4,32175,11,2015
+Ghent University,Belgium,49.73,28.0,55.5,49.5,32166,9,2014
+Ghent University,Belgium,49.73,27.8,56.2,49.1,32166,9,2015
+Korea University,South Korea,49.84,0.0,0.0,35.5,24043,14,2014
+Korea University,South Korea,49.79,0.0,0.0,35.9,24043,14,2015
+Kyoto University,Japan,65.76,41.3,64.8,21.1,22809,7,2012
+Kyoto University,Japan,69.46,40.8,66.8,26.3,22809,7,2013
+Kyoto University,Japan,73.21,39.9,63.2,27.5,22809,7,2014
+Kyoto University,Japan,68.6,38.9,62.8,29.0,22809,7,2015
+Laval University,Canada,47.47,0.0,0.0,54.0,27227,12,2014
+Laval University,Canada,46.95,0.0,0.0,55.7,27227,12,2015
+Osaka University,Japan,54.43,25.9,51.0,21.1,23144,9,2012
+Osaka University,Japan,52.79,25.5,52.0,23.6,23144,9,2013
+Osaka University,Japan,58.35,26.8,49.0,27.6,23144,9,2014
+Osaka University,Japan,56.03,25.7,49.1,29.1,23144,9,2015
+Tufts University,USA,44.91,0.0,57.3,41.3,10410,14,2012
+Tufts University,USA,52.71,0.0,56.1,43.4,10410,14,2014
+Tufts University,USA,51.22,0.0,56.4,51.1,10410,14,2015
+Wuhan University,China,45.13,0.0,0.0,33.1,46227,7,2015
+Aarhus University,Denmark,50.17,27.4,49.6,67.2,23895,14,2014
+Aarhus University,Denmark,49.65,27.3,49.9,66.3,23895,14,2015
+Boston University,USA,48.31,28.0,64.2,37.2,24789,17,2012
+Boston University,USA,48.96,27.4,66.8,39.2,24789,17,2013
+Boston University,USA,53.96,27.8,63.5,44.2,24789,17,2014
+Boston University,USA,53.43,27.3,63.6,47.8,24789,17,2015
+Curtin University,Australia,44.52,0.0,0.0,91.3,30333,38,2015
+Dartmouth College,USA,48.5,0.0,54.9,30.6,6178,16,2012
+Dartmouth College,USA,58.0,0.0,50.5,32.7,6178,16,2014
+Dartmouth College,USA,56.35,0.0,50.0,33.1,6178,16,2015
+Deakin University,Australia,44.79,0.0,0.0,73.4,32713,17,2014
+Deakin University,Australia,44.56,0.0,0.0,71.8,32713,17,2015
+Drexel University,USA,46.89,0.0,0.0,38.2,20713,18,2014
+Drexel University,USA,46.43,0.0,0.0,42.2,20713,18,2015
+Durham University,United Kingdom,46.87,0.0,56.1,76.8,15489,24,2014
+Durham University,United Kingdom,46.42,0.0,56.9,80.4,15489,24,2015
+Kyushu University,Japan,51.96,0.0,0.0,24.5,18925,8,2014
+Kyushu University,Japan,50.6,0.0,0.0,26.1,18925,8,2015
+Leiden University,Netherlands,45.13,27.6,57.0,54.4,21222,10,2012
+Leiden University,Netherlands,50.29,27.3,59.4,58.5,21222,10,2014
+Leiden University,Netherlands,50.17,26.5,61.3,59.5,21222,10,2015
+McGill University,Canada,51.72,29.3,75.5,81.4,31326,23,2012
+McGill University,Canada,50.77,29.9,75.7,75.9,31326,23,2013
+McGill University,Canada,58.39,28.3,68.1,77.8,31326,23,2014
+McGill University,Canada,56.49,28.5,69.6,79.0,31326,23,2015
+Monash University,Australia,48.71,0.0,54.6,78.3,50882,36,2014
+Monash University,Australia,48.91,0.0,56.9,79.6,50882,36,2015
+Nagoya University,Japan,46.89,24.4,0.0,21.2,15529,10,2012
+Nagoya University,Japan,49.82,0.0,0.0,28.0,15529,10,2014
+Nagoya University,Japan,49.57,26.7,0.0,31.8,15529,10,2015
+Peking University,China,55.3,0.0,65.0,60.6,40148,14,2014
+Peking University,China,54.26,0.0,65.2,53.7,40148,14,2015
+Temple University,USA,45.59,0.0,0.0,22.4,33268,5,2014
+Tohoku University,Japan,45.82,0.0,50.8,25.6,17200,7,2012
+Tohoku University,Japan,53.65,0.0,48.5,29.3,17200,7,2014
+Tohoku University,Japan,52.57,0.0,48.1,29.7,17200,7,2015
+Tulane University,USA,47.34,0.0,0.0,29.0,11381,8,2014
+Tulane University,USA,46.31,0.0,0.0,29.7,11381,8,2015
+Yonsei University,South Korea,50.95,0.0,45.1,35.0,24774,14,2014
+Yonsei University,South Korea,51.02,0.0,0.0,35.7,24774,14,2015
+Aalborg University,Denmark,44.83,0.0,0.0,70.8,17422,15,2014
+Aalborg University,Denmark,44.59,0.0,0.0,65.8,17422,15,2015
+Cardiff University,United Kingdom,47.74,0.0,0.0,70.6,23347,23,2014
+Cardiff University,United Kingdom,47.46,0.0,0.0,69.3,23347,23,2015
+Cornell University,USA,73.69,50.8,80.5,53.4,21424,19,2012
+Cornell University,USA,76.99,50.0,83.3,53.8,21424,19,2013
+Cornell University,USA,85.8,50.6,79.1,55.6,21424,19,2014
+Cornell University,USA,86.79,50.5,79.4,59.0,21424,19,2015
+Hanyang University,South Korea,48.63,0.0,0.0,42.9,16729,19,2014
+Hanyang University,South Korea,47.6,0.0,0.0,48.4,16729,19,2015
+Harvard University,USA,100.0,100.0,93.9,67.5,20152,25,2012
+Harvard University,USA,100.0,100.0,93.6,63.7,20152,25,2013
+Harvard University,USA,100.0,100.0,93.9,66.2,20152,25,2014
+Harvard University,USA,100.0,100.0,93.3,67.6,20152,25,2015
+Nanjing University,China,47.67,0.0,0.0,50.8,29743,10,2014
+Nanjing University,China,46.61,0.0,0.0,50.2,29743,10,2015
+Tilburg University,Netherlands,44.78,0.0,0.0,57.6,7576,10,2014
+University of Bath,United Kingdom,45.44,0.0,0.0,77.4,12830,30,2014
+University of Bath,United Kingdom,45.14,0.0,0.0,76.1,12830,30,2015
+University of Bern,Switzerland,47.93,0.0,47.4,78.5,14708,14,2014
+University of Bern,Switzerland,47.49,0.0,51.9,80.7,14708,14,2015
+University of Bonn,Germany,51.37,24.6,45.6,54.2,32474,13,2014
+University of Bonn,Germany,48.54,24.3,46.1,54.8,32474,13,2015
+University of Graz,Austria,45.04,0.0,0.0,59.9,20584,12,2014
+University of Graz,Austria,44.54,0.0,0.0,64.8,20584,12,2015
+University of Iowa,USA,49.95,0.0,46.7,29.3,27526,11,2014
+University of Iowa,USA,49.01,0.0,47.5,31.7,27526,11,2015
+University of Kiel,Germany,47.39,0.0,0.0,44.2,24444,8,2014
+University of Kiel,Germany,47.11,0.0,0.0,44.2,24444,8,2015
+University of Oslo,Norway,44.26,28.9,43.6,63.9,27139,18,2012
+University of Oslo,Norway,46.1,28.7,0.0,59.0,27139,18,2013
+University of Oslo,Norway,50.7,28.1,45.3,70.3,27139,18,2014
+University of Oslo,Norway,50.81,29.4,46.7,60.3,27139,18,2015
+University of Pisa,Italy,46.3,0.0,0.0,35.0,47247,4,2014
+University of Pisa,Italy,46.03,0.0,0.0,36.7,47247,4,2015
+University of Utah,USA,52.64,26.0,51.9,23.3,25674,9,2012
+University of Utah,USA,51.14,25.5,53.2,25.2,25674,9,2013
+University of Utah,USA,54.67,25.0,49.1,25.5,25674,9,2014
+University of Utah,USA,52.89,24.5,48.6,27.5,25674,9,2015
+University of York,United Kingdom,45.99,0.0,52.6,73.6,0,0,2014
+University of York,United Kingdom,45.69,0.0,53.4,75.0,0,0,2015
+Uppsala University,Sweden,49.96,29.5,51.9,57.8,25266,12,2014
+Uppsala University,Sweden,49.57,29.2,54.6,57.5,25266,12,2015
+Utrecht University,Netherlands,43.47,30.5,60.4,58.1,30779,7,2012
+Utrecht University,Netherlands,45.73,30.4,64.1,47.3,30779,7,2013
+Utrecht University,Netherlands,52.42,30.2,57.7,49.2,30779,7,2014
+Utrecht University,Netherlands,51.74,29.8,58.0,52.9,30779,7,2015
+Yeshiva University,USA,48.67,0.0,46.1,25.6,6753,7,2014
+Yeshiva University,USA,48.11,0.0,46.7,27.6,6753,7,2015
+Brandeis University,USA,47.31,0.0,46.6,50.6,5495,22,2014
+Brandeis University,USA,46.29,0.0,50.3,54.7,5495,22,2015
+Carleton University,Canada,44.75,0.0,0.0,57.5,25036,18,2014
+Carleton University,Canada,44.53,0.0,0.0,61.1,25036,18,2015
+Columbia University,USA,78.86,60.1,87.5,67.6,25055,28,2012
+Columbia University,USA,88.21,59.8,87.0,66.1,25055,28,2013
+Columbia University,USA,97.41,59.6,85.2,68.0,25055,28,2014
+Columbia University,USA,96.14,58.8,84.4,68.3,25055,28,2015
+Hokkaido University,Japan,48.18,0.0,0.0,24.6,18162,9,2014
+Hokkaido University,Japan,47.97,0.0,0.0,25.2,18162,9,2015
+McMaster University,Canada,49.51,24.8,54.5,68.0,23823,15,2014
+McMaster University,Canada,48.74,24.4,55.3,69.4,23823,15,2015
+New York University,USA,60.55,40.8,69.0,38.1,42056,19,2012
+New York University,USA,63.99,40.5,72.8,38.7,42056,19,2013
+New York University,USA,72.29,39.6,67.4,41.8,42056,19,2014
+New York University,USA,68.39,38.8,69.9,41.2,42056,19,2015
+Stanford University,USA,89.5,72.8,93.9,57.2,15596,22,2012
+Stanford University,USA,93.94,72.6,93.7,56.6,15596,22,2013
+Stanford University,USA,99.09,72.1,93.8,68.0,15596,22,2014
+Stanford University,USA,98.66,73.3,92.9,69.0,15596,22,2015
+Syracuse University,USA,44.91,0.0,47.3,41.2,19660,15,2015
+Tel Aviv University,Israel,48.76,0.0,45.4,30.1,23977,4,2012
+Tel Aviv University,Israel,52.63,0.0,44.3,43.3,23977,4,2014
+Tel Aviv University,Israel,51.75,0.0,46.6,46.1,23977,4,2015
+Tsinghua University,China,52.6,0.0,63.5,42.6,39763,10,2014
+Tsinghua University,China,52.21,0.0,65.1,44.6,39763,10,2015
+University of Basel,Switzerland,49.17,24.8,57.7,91.1,12551,24,2014
+University of Basel,Switzerland,48.48,24.9,58.4,91.2,12551,24,2015
+University of Essex,United Kingdom,44.92,0.0,0.0,82.4,12695,39,2014
+University of Essex,United Kingdom,44.45,0.0,0.0,86.7,12695,39,2015
+University of Leeds,United Kingdom,49.23,0.0,49.5,68.5,27703,21,2014
+University of Leeds,United Kingdom,48.41,0.0,50.4,67.6,27703,21,2015
+University of Miami,USA,49.62,0.0,45.3,32.9,15286,14,2014
+University of Miami,USA,49.09,0.0,48.0,56.7,15286,14,2015
+University of Milan,Italy,48.48,0.0,0.0,35.6,58618,5,2014
+University of Milan,Italy,48.07,0.0,0.0,37.4,58618,5,2015
+University of Otago,New Zealand,45.8,0.0,0.0,84.8,18600,21,2014
+University of Otago,New Zealand,45.44,0.0,0.0,81.5,18600,21,2015
+University of Padua,Italy,48.4,0.0,0.0,38.9,62577,4,2014
+University of Padua,Italy,48.17,0.0,0.0,40.4,62577,4,2015
+University of Pavia,Italy,45.92,0.0,0.0,40.5,22958,6,2014
+University of Pavia,Italy,45.64,0.0,0.0,43.5,22958,6,2015
+University of Porto,Portugal,46.42,0.0,0.0,43.9,32720,9,2014
+University of Turin,Italy,47.4,0.0,0.0,39.7,67552,6,2014
+University of Turin,Italy,47.04,0.0,0.0,39.3,67552,6,2015
+University of Turku,Finland,45.27,0.0,0.0,46.3,12326,5,2015
+Zhejiang University,China,47.76,0.0,0.0,21.0,47508,5,2014
+Zhejiang University,China,47.66,0.0,0.0,21.5,47508,5,2015
+Bielefeld University,Germany,45.15,0.0,0.0,46.9,21428,8,2014
+Bielefeld University,Germany,44.91,0.0,0.0,48.6,21428,8,2015
+Dalhousie University,Canada,46.52,0.0,0.0,59.1,15064,18,2014
+Dalhousie University,Canada,46.17,0.0,0.0,71.6,15064,18,2015
+Karolinska Institute,Sweden,47.61,33.4,73.1,82.0,7774,22,2012
+Karolinska Institute,Sweden,47.98,32.7,72.4,64.5,7774,22,2013
+Karolinska Institute,Sweden,53.64,31.9,67.8,73.2,7774,22,2014
+Karolinska Institute,Sweden,52.79,31.9,66.8,60.6,7774,22,2015
+King Saud University,Saudi Arabia,45.45,0.0,0.0,72.2,40666,7,2014
+Lancaster University,United Kingdom,45.33,0.0,49.7,81.2,11512,33,2014
+Lancaster University,United Kingdom,45.08,0.0,52.0,84.7,11512,33,2015
+Macquarie University,Australia,45.18,0.0,0.0,91.1,27930,44,2014
+Macquarie University,Australia,44.96,0.0,0.0,89.2,27930,44,2015
+Newcastle University,United Kingdom,47.42,0.0,44.5,76.3,20174,29,2014
+Newcastle University,United Kingdom,47.17,0.0,0.0,73.8,20174,29,2015
+Princeton University,USA,82.5,62.1,92.9,49.6,7929,27,2012
+Princeton University,USA,82.17,61.9,92.7,54.5,7929,27,2013
+Princeton University,USA,88.56,60.7,92.7,59.6,7929,27,2014
+Princeton University,USA,89.42,61.0,90.9,61.2,7929,27,2015
+Stockholm University,Sweden,48.27,26.8,52.4,53.4,31715,8,2014
+Stockholm University,Sweden,48.23,26.7,54.6,53.2,31715,8,2015
+University of Bergen,Norway,46.31,0.0,0.0,62.9,11623,12,2014
+University of Bergen,Norway,46.18,0.0,0.0,65.3,11623,12,2015
+University of Bremen,Germany,44.68,0.0,0.0,53.0,18590,11,2015
+University of Exeter,United Kingdom,45.79,0.0,48.7,76.7,17755,28,2014
+University of Exeter,United Kingdom,45.59,0.0,49.7,79.8,17755,28,2015
+University of Geneva,Switzerland,47.94,28.5,49.8,97.5,15668,39,2012
+University of Geneva,Switzerland,48.83,28.7,53.5,95.3,15668,39,2013
+University of Geneva,Switzerland,53.5,28.5,51.0,96.7,15668,39,2014
+University of Geneva,Switzerland,51.46,29.4,53.8,96.8,15668,39,2015
+University of Guelph,Canada,45.74,0.0,0.0,39.1,21643,4,2014
+University of Kansas,USA,47.82,0.0,0.0,33.6,0,0,2014
+University of Kansas,USA,47.52,0.0,0.0,32.2,0,0,2015
+University of Lisbon,Portugal,46.43,0.0,0.0,46.8,47849,9,2015
+University of Ottawa,Canada,47.69,0.0,45.3,62.4,36733,15,2014
+University of Ottawa,Canada,47.6,0.0,46.6,63.2,36733,15,2015
+University of Oxford,United Kingdom,82.34,56.1,93.6,91.9,19919,34,2012
+University of Oxford,United Kingdom,92.54,55.9,93.7,88.7,19919,34,2013
+University of Oxford,United Kingdom,97.51,57.4,93.9,90.2,19919,34,2014
+University of Oxford,United Kingdom,96.46,56.6,93.2,90.7,19919,34,2015
+University of Surrey,United Kingdom,45.12,0.0,0.0,83.5,12063,38,2014
+University of Sussex,United Kingdom,48.12,0.0,51.2,80.1,12001,35,2014
+University of Sussex,United Kingdom,46.49,0.0,53.6,83.6,12001,35,2015
+University of Sydney,Australia,44.13,24.6,62.4,88.1,41868,28,2012
+University of Sydney,Australia,44.77,24.7,65.7,83.0,41868,28,2013
+University of Sydney,Australia,51.58,0.0,58.8,84.8,41868,28,2014
+University of Sydney,Australia,51.61,0.0,62.7,83.6,41868,28,2015
+University of Twente,Netherlands,45.36,0.0,46.2,65.5,6631,26,2014
+University of Twente,Netherlands,45.14,0.0,0.0,67.2,6631,26,2015
+University of Vienna,Austria,47.78,0.0,46.2,89.5,34651,25,2014
+University of Vienna,Austria,47.03,0.0,46.9,91.0,34651,25,2015
+University of Warsaw,Poland,45.45,0.0,0.0,42.8,49292,7,2014
+University of Warsaw,Poland,44.91,0.0,0.0,41.6,49292,7,2015
+University of Zurich,Switzerland,44.51,29.9,61.9,87.4,26583,19,2012
+University of Zurich,Switzerland,46.54,29.7,58.8,84.1,26583,19,2013
+University of Zurich,Switzerland,52.69,30.3,51.2,85.5,26583,19,2014
+University of Zurich,Switzerland,51.14,30.1,53.9,86.9,26583,19,2015
+Georgetown University,USA,50.28,0.0,47.0,43.6,15408,14,2014
+Georgetown University,USA,49.92,0.0,47.7,43.3,15408,14,2015
+Iowa State University,USA,48.47,0.0,45.5,38.8,29991,11,2014
+Iowa State University,USA,47.71,0.0,46.2,40.6,29991,11,2015
+Maastricht University,Netherlands,47.11,0.0,52.9,89.1,15626,48,2014
+Maastricht University,Netherlands,47.0,0.0,54.3,89.7,15626,48,2015
+University of Alberta,Canada,51.23,0.0,52.0,70.1,36299,23,2014
+University of Alberta,Canada,50.25,0.0,52.6,73.4,36299,23,2015
+University of Antwerp,Belgium,46.08,0.0,46.6,61.1,12346,16,2014
+University of Antwerp,Belgium,45.84,0.0,47.9,61.0,12346,16,2015
+University of Arizona,USA,50.29,27.4,54.2,28.4,36429,8,2012
+University of Arizona,USA,46.39,26.5,57.7,31.3,36429,8,2013
+University of Arizona,USA,53.77,25.4,52.4,38.0,36429,8,2014
+University of Arizona,USA,53.26,24.7,56.5,38.8,36429,8,2015
+University of Bologna,Italy,47.59,0.0,0.0,40.7,85532,7,2014
+University of Bologna,Italy,47.28,0.0,0.0,43.1,85532,7,2015
+University of Bristol,United Kingdom,43.77,28.4,60.9,73.7,17906,25,2012
+University of Bristol,United Kingdom,49.97,28.9,56.3,75.0,17906,25,2014
+University of Bristol,United Kingdom,49.59,28.3,58.9,76.6,17906,25,2015
+University of Chicago,USA,73.82,57.2,90.2,58.8,14221,21,2012
+University of Chicago,USA,79.16,57.1,90.4,55.3,14221,21,2013
+University of Chicago,USA,92.03,57.4,87.8,58.6,14221,21,2014
+University of Chicago,USA,90.7,57.1,87.1,65.2,14221,21,2015
+University of Ferrara,Italy,45.6,0.0,0.0,38.6,18882,7,2014
+University of Ferrara,Italy,45.36,0.0,0.0,42.1,18882,7,2015
+University of Florida,USA,48.8,27.9,50.0,25.9,50095,9,2012
+University of Florida,USA,48.93,28.5,54.5,31.2,50095,9,2013
+University of Florida,USA,54.76,26.8,50.4,30.9,50095,9,2014
+University of Florida,USA,54.18,26.2,52.5,32.2,50095,9,2015
+University of Houston,USA,48.91,0.0,0.0,31.5,40325,9,2014
+University of Houston,USA,47.83,0.0,0.0,33.1,40325,9,2015
+University of Toronto,Canada,53.43,40.8,81.6,69.0,66198,15,2012
+University of Toronto,Canada,56.11,40.3,82.2,65.1,66198,15,2013
+University of Toronto,Canada,60.87,41.8,78.3,70.0,66198,15,2014
+University of Toronto,Canada,60.04,40.6,79.3,71.2,66198,15,2015
+University of Trieste,Italy,45.73,0.0,0.0,49.8,18135,9,2014
+University of Trieste,Italy,45.54,0.0,0.0,50.7,18135,9,2015
+University of Tsukuba,Japan,47.0,0.0,0.0,32.6,15930,16,2014
+University of Tsukuba,Japan,46.41,0.0,0.0,36.1,15930,16,2015
+University of Vermont,USA,46.2,0.0,0.0,21.0,0,0,2014
+University of Vermont,USA,45.7,0.0,0.0,21.0,0,0,2015
+University of Warwick,United Kingdom,46.13,0.0,49.4,82.9,18529,37,2014
+University of Warwick,United Kingdom,46.05,24.6,53.9,85.7,18529,37,2015
+University of Wyoming,USA,45.18,0.0,0.0,29.7,0,0,2014
+Vanderbilt University,USA,48.44,31.4,59.6,26.8,12161,10,2012
+Vanderbilt University,USA,47.8,31.0,56.6,27.5,12161,10,2013
+Vanderbilt University,USA,53.69,30.6,55.0,28.6,12161,10,2014
+Vanderbilt University,USA,53.05,30.2,55.2,28.3,12161,10,2015
+Ewha Womans University,South Korea,45.2,0.0,0.0,36.0,17625,6,2015
+RWTH Aachen University,Germany,47.26,0.0,50.3,55.5,37917,16,2014
+RWTH Aachen University,Germany,46.9,0.0,49.2,56.8,37917,16,2015
+Stony Brook University,USA,49.92,0.0,45.8,57.8,21908,24,2014
+Stony Brook University,USA,49.09,0.0,46.6,60.5,21908,24,2015
+Sun Yat-sen University,China,46.42,0.0,0.0,25.5,51351,8,2014
+Sun Yat-sen University,China,46.25,0.0,0.0,37.0,51351,8,2015
+University of Aberdeen,United Kingdom,46.63,0.0,45.2,83.6,12938,33,2014
+University of Aberdeen,United Kingdom,46.17,0.0,47.1,84.1,12938,33,2015
+University of Delaware,USA,47.16,0.0,46.0,37.1,19262,10,2014
+University of Delaware,USA,46.21,0.0,47.0,40.6,19262,10,2015
+University of Florence,Italy,46.8,0.0,0.0,37.3,54290,7,2014
+University of Florence,Italy,46.58,0.0,0.0,37.4,54290,7,2015
+University of Helsinki,Finland,44.44,27.6,54.8,46.8,23505,6,2012
+University of Helsinki,Finland,44.39,27.2,56.4,48.3,23505,6,2013
+University of Helsinki,Finland,50.76,27.5,52.6,51.3,23505,6,2014
+University of Helsinki,Finland,50.04,28.2,53.9,49.7,23505,6,2015
+University of Konstanz,Germany,45.22,0.0,0.0,58.9,10930,12,2014
+University of Konstanz,Germany,44.81,0.0,0.0,57.0,10930,12,2015
+University of Lausanne,Switzerland,48.05,0.0,50.1,84.5,11964,22,2014
+University of Lausanne,Switzerland,47.73,0.0,51.4,85.1,11964,22,2015
+University of Manitoba,Canada,47.56,0.0,0.0,40.0,28576,11,2014
+University of Manitoba,Canada,47.04,0.0,0.0,43.4,28576,11,2015
+University of Montreal,Canada,49.79,0.0,52.3,75.6,38264,25,2014
+University of Montreal,Canada,48.72,0.0,53.4,76.7,38264,25,2015
+University of Tasmania,Australia,44.8,0.0,0.0,69.9,18340,21,2014
+University of Valencia,Spain,46.34,0.0,0.0,39.3,58413,9,2014
+University of Valencia,Spain,46.03,0.0,0.0,43.7,58413,9,2015
+University of Victoria,Canada,45.66,0.0,0.0,67.0,17581,11,2014
+University of Victoria,Canada,45.48,0.0,47.7,70.1,17581,11,2015
+University of Virginia,USA,45.2,0.0,49.0,26.4,23845,12,2012
+University of Virginia,USA,58.6,0.0,51.8,30.2,23845,12,2014
+University of Virginia,USA,56.73,0.0,52.1,31.8,23845,12,2015
+University of Waterloo,Canada,46.58,0.0,0.0,62.0,30726,14,2014
+University of Waterloo,Canada,46.34,0.0,0.0,63.1,30726,14,2015
+Wake Forest University,USA,49.46,0.0,45.7,23.7,7326,5,2014
+Wake Forest University,USA,48.52,0.0,0.0,26.0,7326,5,2015
+Wayne State University,USA,48.07,0.0,0.0,28.2,23065,7,2014
+Wayne State University,USA,47.67,0.0,0.0,30.7,23065,7,2015
+George Mason University,USA,45.4,0.0,0.0,37.3,26622,7,2014
+George Mason University,USA,45.13,0.0,0.0,35.8,26622,7,2015
+Kansas State University,USA,46.2,0.0,0.0,34.1,21379,10,2014
+Kansas State University,USA,45.47,0.0,0.0,41.5,21379,10,2015
+Northeastern University,USA,46.2,0.0,45.4,48.5,18539,26,2014
+Northeastern University,USA,46.29,0.0,46.8,54.7,18539,26,2015
+Northwestern University,USA,54.4,38.8,76.2,35.3,18334,15,2012
+Northwestern University,USA,56.12,38.9,83.1,33.8,18334,15,2013
+Northwestern University,USA,66.18,39.4,77.1,34.4,18334,15,2014
+Northwestern University,USA,66.56,38.8,79.2,36.7,18334,15,2015
+Oregon State University,USA,46.82,0.0,0.0,35.4,22578,9,2014
+Oregon State University,USA,46.42,0.0,0.0,36.7,22578,9,2015
+Pompeu Fabra University,Spain,45.31,0.0,48.1,63.2,10901,13,2015
+Simon Fraser University,Canada,45.58,0.0,0.0,58.4,26640,19,2014
+Simon Fraser University,Canada,45.4,0.0,0.0,61.4,26640,19,2015
+Stellenbosch University,South Africa,46.26,0.0,0.0,46.7,21849,8,2014
+Stellenbosch University,South Africa,45.92,0.0,0.0,47.8,21849,8,2015
+University College Cork,Ireland,45.25,0.0,0.0,67.1,15805,15,2014
+University College Cork,Ireland,45.03,0.0,0.0,70.8,15805,15,2015
+University of Amsterdam,Netherlands,49.97,0.0,55.9,58.3,24570,11,2014
+University of Amsterdam,Netherlands,49.83,0.0,58.2,60.5,24570,11,2015
+University of Barcelona,Spain,50.17,0.0,0.0,45.0,47491,10,2014
+University of Barcelona,Spain,49.79,0.0,0.0,47.8,47491,10,2015
+University of Cambridge,United Kingdom,86.17,69.8,92.4,85.3,18812,34,2012
+University of Cambridge,United Kingdom,90.24,69.6,92.6,83.6,18812,34,2013
+University of Cambridge,United Kingdom,97.64,69.2,92.3,86.7,18812,34,2014
+University of Cambridge,United Kingdom,96.81,68.8,92.0,87.8,18812,34,2015
+University of Cape Town,South Africa,46.78,0.0,50.5,77.2,20040,18,2014
+University of Cape Town,South Africa,46.58,0.0,52.6,76.7,20040,18,2015
+University of Groningen,Netherlands,49.89,26.7,52.9,53.0,24556,12,2014
+University of Groningen,Netherlands,50.1,27.0,53.1,56.1,24556,12,2015
+University of Innsbruck,Austria,46.12,0.0,0.0,91.4,18209,39,2014
+University of Innsbruck,Austria,45.51,0.0,0.0,93.4,18209,39,2015
+University of Leicester,United Kingdom,46.87,0.0,46.7,81.6,14541,35,2014
+University of Leicester,United Kingdom,46.72,0.0,45.7,83.9,14541,35,2015
+University of Liverpool,United Kingdom,47.69,0.0,46.3,75.0,18815,30,2014
+University of Liverpool,United Kingdom,47.49,0.0,49.1,79.5,18815,30,2015
+University of Newcastle,Australia,44.97,0.0,0.0,70.5,23508,18,2014
+University of Rochester,USA,49.51,25.5,56.8,45.7,9390,26,2012
+University of Rochester,USA,46.44,25.4,57.2,45.9,9390,26,2013
+University of Rochester,USA,53.06,24.8,53.6,50.7,9390,26,2014
+University of Rochester,USA,52.03,0.0,52.7,55.5,9390,26,2015
+University of Stuttgart,Germany,45.79,0.0,0.0,59.3,24099,20,2015
+VU University Amsterdam,Netherlands,49.47,24.0,49.0,49.2,23280,6,2014
+VU University Amsterdam,Netherlands,49.44,24.2,51.4,50.6,23280,6,2015
+Arizona State University,USA,51.14,24.9,48.9,28.6,83236,9,2014
+Arizona State University,USA,51.13,24.5,46.9,29.5,83236,9,2015
+Johns Hopkins University,USA,71.6,46.3,83.0,59.7,15128,23,2015
+University of Birmingham,United Kingdom,49.48,0.0,48.3,72.2,25295,23,2014
+University of Birmingham,United Kingdom,48.7,0.0,50.2,75.8,25295,23,2015
+University of Canterbury,New Zealand,45.17,0.0,0.0,88.0,12187,20,2014
+University of Cincinnati,USA,48.6,0.0,0.0,25.4,36108,6,2014
+University of Cincinnati,USA,48.56,0.0,0.0,26.0,36108,6,2015
+University of Copenhagen,Denmark,44.15,33.1,49.0,74.8,27545,19,2012
+University of Copenhagen,Denmark,47.12,33.8,53.6,73.5,27545,19,2013
+University of Copenhagen,Denmark,52.94,34.5,48.5,76.0,27545,19,2014
+University of Copenhagen,Denmark,52.51,35.7,49.0,71.8,27545,19,2015
+University of Gothenburg,Sweden,48.79,0.0,0.0,47.1,26420,12,2014
+University of Gothenburg,Sweden,46.79,0.0,0.0,46.8,26420,12,2015
+University of Notre Dame,USA,54.25,0.0,54.7,47.5,11829,10,2014
+University of Notre Dame,USA,52.27,0.0,56.5,51.4,11829,10,2015
+University of Nottingham,United Kingdom,43.79,25.5,47.7,72.6,30144,27,2012
+University of Nottingham,United Kingdom,49.41,0.0,47.4,70.3,30144,27,2014
+University of Nottingham,United Kingdom,49.02,0.0,47.8,70.6,30144,27,2015
+University of St Andrews,United Kingdom,46.15,0.0,51.6,88.8,8338,47,2014
+University of St Andrews,United Kingdom,45.89,0.0,53.6,90.5,8338,47,2015
+University of Strasbourg,France,48.61,24.5,0.0,69.2,46208,21,2014
+University of Strasbourg,France,47.89,24.9,0.0,69.5,46208,21,2015
+University of Wollongong,Australia,45.1,0.0,0.0,83.9,16489,24,2014
+University of Wollongong,Australia,44.88,0.0,0.0,80.4,16489,24,2015
+King Abdulaziz University,Saudi Arabia,44.26,0.0,0.0,74.3,35889,21,2014
+Michigan State University,USA,50.69,0.0,55.9,52.6,44750,15,2014
+Michigan State University,USA,49.74,24.0,57.3,55.0,44750,15,2015
+Seoul National University,South Korea,46.74,0.0,50.1,16.3,26389,10,2012
+Seoul National University,South Korea,66.06,0.0,65.2,29.4,26389,10,2014
+Seoul National University,South Korea,64.82,0.0,64.8,30.3,26389,10,2015
+University College Dublin,Ireland,46.77,0.0,46.7,79.6,22193,23,2014
+University College Dublin,Ireland,46.79,0.0,0.0,79.4,22193,23,2015
+University College London,United Kingdom,55.21,43.7,83.2,91.8,26607,46,2012
+University College London,United Kingdom,56.0,43.0,85.5,89.0,26607,46,2013
+University College London,United Kingdom,61.05,43.3,77.6,90.2,26607,46,2014
+University College London,United Kingdom,62.27,44.5,78.7,90.6,26607,46,2015
+University of Connecticut,USA,47.35,0.0,0.0,38.7,25742,11,2014
+University of Connecticut,USA,47.06,0.0,0.0,38.8,25742,11,2015
+University of East Anglia,United Kingdom,45.87,0.0,46.0,72.3,14992,28,2014
+University of East Anglia,United Kingdom,45.58,0.0,45.9,76.5,14992,28,2015
+University of Southampton,United Kingdom,49.42,0.0,48.9,79.1,20925,29,2014
+University of Southampton,United Kingdom,48.77,0.0,51.9,82.4,20925,29,2015
+Carnegie Mellon University,USA,51.6,30.6,78.4,55.0,11885,35,2012
+Carnegie Mellon University,USA,49.56,30.4,81.5,51.4,11885,35,2013
+Carnegie Mellon University,USA,55.3,29.4,76.0,58.1,11885,35,2014
+Carnegie Mellon University,USA,54.0,29.2,74.3,59.3,11885,35,2015
+National Taiwan University,Taiwan,54.19,0.0,49.2,27.3,31891,7,2014
+National Taiwan University,Taiwan,54.23,0.0,49.3,27.5,31891,7,2015
+San Diego State University,USA,45.88,0.0,0.0,22.2,27420,5,2014
+San Diego State University,USA,45.41,0.0,0.0,26.9,27420,5,2015
+University of Pennsylvania,USA,73.64,50.5,84.9,34.3,20376,20,2012
+University of Pennsylvania,USA,77.24,49.6,86.6,38.1,20376,20,2013
+University of Pennsylvania,USA,79.3,47.1,81.0,40.6,20376,20,2014
+University of Pennsylvania,USA,77.6,46.1,81.0,43.8,20376,20,2015
+Indian Institute of Science,India,44.96,0.0,0.0,18.2,3318,1,2015
+Radboud University Nijmegen,Netherlands,49.85,0.0,50.2,58.6,17713,10,2014
+Radboud University Nijmegen,Netherlands,49.3,0.0,51.0,61.6,17713,10,2015
+Sapienza University of Rome,Italy,49.97,0.0,0.0,37.5,120986,7,2015
+Charles University in Prague,Czech Republic,46.23,0.0,0.0,53.2,51438,15,2014
+Charles University in Prague,Czech Republic,46.32,0.0,0.0,53.9,51438,15,2015
+City University of Hong Kong,Hong Kong,45.67,0.0,0.0,65.9,10015,28,2014
+City University of Hong Kong,Hong Kong,45.33,0.0,46.3,71.3,10015,28,2015
+Medical University of Vienna,Austria,46.29,0.0,0.0,69.4,7426,28,2014
+Medical University of Vienna,Austria,46.39,0.0,0.0,73.1,7426,28,2015
+University of Duisburg-Essen,Germany,46.31,0.0,0.0,47.7,36051,11,2014
+University of Duisburg-Essen,Germany,46.13,0.0,0.0,49.2,36051,11,2015
+National Tsing Hua University,Taiwan,45.46,0.0,0.0,21.5,10221,5,2014
+National Tsing Hua University,Taiwan,45.14,0.0,0.0,24.8,10221,5,2015
+Shanghai Jiao Tong University,China,48.02,0.0,0.0,22.8,38191,6,2014
+Shanghai Jiao Tong University,China,47.96,0.0,0.0,23.9,38191,6,2015
+Tokyo Institute of Technology,Japan,51.53,0.0,50.8,32.1,9586,13,2014
+Tokyo Institute of Technology,Japan,50.13,0.0,50.9,37.0,9586,13,2015
+University of Eastern Finland,Finland,45.69,0.0,0.0,39.7,10798,6,2014
+University of Eastern Finland,Finland,45.37,0.0,0.0,44.1,10798,6,2015
+Delft University of Technology,Netherlands,46.63,0.0,59.1,74.2,15920,25,2014
+Delft University of Technology,Netherlands,46.46,0.0,59.2,77.9,15920,25,2015
+National Cheng Kung University,Taiwan,47.16,0.0,0.0,24.9,21234,11,2014
+National Cheng Kung University,Taiwan,46.97,0.0,0.0,26.7,21234,11,2015
+National Chiao Tung University,Taiwan,45.49,0.0,0.0,28.9,12646,5,2014
+National Chiao Tung University,Taiwan,45.24,0.0,0.0,30.7,12646,5,2015
+Technical University of Berlin,Germany,45.52,0.0,0.0,70.4,0,0,2015
+University of British Columbia,Canada,47.74,34.6,77.4,88.7,50152,25,2012
+University of British Columbia,Canada,48.51,34.2,77.3,82.1,50152,25,2013
+University of British Columbia,Canada,54.75,35.1,70.8,84.2,50152,25,2014
+University of British Columbia,Canada,53.92,34.1,71.8,84.8,50152,25,2015
+University of Southern Denmark,Denmark,45.83,0.0,0.0,66.4,22210,16,2014
+University of Southern Denmark,Denmark,45.46,0.0,0.0,67.1,22210,16,2015
+Autonomous University of Madrid,Spain,46.29,0.0,0.0,46.0,28296,15,2014
+Autonomous University of Madrid,Spain,45.92,0.0,0.0,48.8,28296,15,2015
+Case Western Reserve University,USA,46.11,24.3,54.6,29.9,9259,17,2012
+Case Western Reserve University,USA,51.27,0.0,55.0,35.4,9259,17,2014
+Case Western Reserve University,USA,50.28,0.0,53.2,34.4,9259,17,2015
+Georgia Institute of Technology,USA,44.71,0.0,77.0,65.0,19967,26,2012
+Georgia Institute of Technology,USA,52.74,24.1,71.6,67.8,19967,26,2014
+Georgia Institute of Technology,USA,52.08,0.0,72.8,68.9,19967,26,2015
+Queen Mary University of London,United Kingdom,47.25,0.0,53.8,88.6,14260,40,2015
+Sharif University of Technology,Iran,44.37,0.0,0.0,19.4,10977,0,2015
+Technical University of Denmark,Denmark,47.98,0.0,51.6,77.4,9990,18,2014
+Technical University of Denmark,Denmark,48.06,0.0,52.7,79.7,9990,18,2015
+University of the Witwatersrand,South Africa,50.4,0.0,0.0,68.2,23321,9,2014
+University of the Witwatersrand,South Africa,48.75,0.0,0.0,66.3,23321,9,2015
+Vienna University of Technology,Austria,45.43,0.0,0.0,72.4,26419,27,2014
+Vienna University of Technology,Austria,45.08,0.0,0.0,75.9,26419,27,2015
+Claude Bernard University Lyon 1,France,47.42,0.0,0.0,50.6,35308,11,2014
+Claude Bernard University Lyon 1,France,47.31,0.0,0.0,52.1,35308,11,2015
+Nanyang Technological University,Singapore,49.35,0.0,57.2,91.0,25028,33,2014
+Nanyang Technological University,Singapore,49.29,0.0,62.2,92.5,25028,33,2015
+National University of Singapore,Singapore,53.52,0.0,72.4,94.3,31592,34,2014
+National University of Singapore,Singapore,53.44,0.0,73.3,94.9,31592,34,2015
+Rensselaer Polytechnic Institute,USA,47.2,0.0,45.6,35.6,6671,16,2014
+Rensselaer Polytechnic Institute,USA,46.19,0.0,0.0,42.8,6671,16,2015
+University of California - Davis,USA,51.06,31.8,71.2,51.4,35364,13,2012
+University of California - Davis,USA,49.16,31.3,71.8,51.7,35364,13,2013
+University of California - Davis,USA,55.18,30.4,63.2,53.7,35364,13,2014
+University of California - Davis,USA,54.85,29.7,63.7,52.9,35364,13,2015
+University of Erlangen-Nuremberg,Germany,47.69,0.0,0.0,49.6,36146,9,2014
+University of Erlangen-Nuremberg,Germany,47.36,0.0,0.0,49.0,36146,9,2015
+Chalmers University of Technology,Sweden,45.57,0.0,0.0,61.5,8605,15,2014
+Chalmers University of Technology,Sweden,45.16,0.0,0.0,62.5,8605,15,2015
+University of California - Irvine,USA,50.64,32.2,55.4,36.3,26614,16,2012
+University of California - Irvine,USA,47.52,32.4,58.2,35.2,26614,16,2013
+University of California - Irvine,USA,52.93,31.9,54.1,36.4,26614,16,2014
+University of California - Irvine,USA,51.51,31.0,56.4,56.1,26614,16,2015
+University of Illinois at Chicago,USA,47.63,0.0,45.0,43.3,24313,17,2014
+University of Illinois at Chicago,USA,47.39,0.0,0.0,53.4,24313,17,2015
+University of Southern California,USA,51.38,31.9,64.0,41.1,36534,20,2012
+University of Southern California,USA,51.56,31.3,66.3,43.4,36534,20,2013
+University of Southern California,USA,55.7,31.0,59.0,43.4,36534,20,2014
+University of Southern California,USA,55.12,31.3,58.4,42.7,36534,20,2015
+Victoria University of Wellington,New Zealand,45.01,0.0,0.0,82.9,17142,21,2014
+Autonomous University of Barcelona,Spain,46.99,0.0,0.0,48.3,30538,10,2014
+Autonomous University of Barcelona,Spain,46.72,0.0,0.0,46.4,30538,10,2015
+California Institute of Technology,USA,85.21,64.1,94.8,56.0,2243,27,2012
+California Institute of Technology,USA,77.59,62.9,95.5,59.8,2243,27,2013
+California Institute of Technology,USA,85.5,60.5,94.9,65.8,2243,27,2014
+California Institute of Technology,USA,84.4,59.6,94.3,67.0,2243,27,2015
+Eindhoven University of Technology,Netherlands,45.82,0.0,52.3,68.7,8176,14,2014
+Eindhoven University of Technology,Netherlands,45.51,0.0,50.5,69.0,8176,14,2015
+Polytechnic University of Valencia,Spain,45.21,0.0,0.0,28.2,33172,7,2014
+Swinburne University of Technology,Australia,44.6,0.0,0.0,68.5,20314,33,2014
+Swinburne University of Technology,Australia,44.38,0.0,0.0,86.9,20314,33,2015
+Queensland University of Technology,Australia,44.48,0.0,0.0,69.8,33391,17,2015
+University of California - Berkeley,USA,78.55,71.6,89.8,50.4,36186,15,2012
+University of California - Berkeley,USA,85.07,71.3,90.5,49.7,36186,15,2013
+University of California - Berkeley,USA,92.25,69.6,89.5,58.5,36186,15,2015
+University of California - Riverside,USA,47.53,0.0,48.7,62.2,20626,12,2014
+University of California - Riverside,USA,47.13,0.0,50.1,61.6,20626,12,2015
+University of California - San Diego,USA,63.11,49.6,73.0,31.5,27233,11,2012
+University of California - San Diego,USA,63.12,49.9,75.2,34.2,27233,11,2013
+University of California - San Diego,USA,68.36,49.3,67.4,35.6,27233,11,2014
+University of California - San Diego,USA,66.59,48.7,68.6,37.0,27233,11,2015
+University of California - Santa Cruz,USA,48.89,24.7,49.9,39.4,17404,1,2014
+University of California - Santa Cruz,USA,48.59,24.5,53.7,54.6,17404,1,2015
+University of Maryland - College Park,USA,47.69,34.7,54.5,35.3,31331,9,2012
+University of Maryland - College Park,USA,48.39,34.7,57.9,40.4,31331,9,2013
+University of Maryland - College Park,USA,53.46,32.7,52.2,42.4,31331,9,2014
+University of Maryland - College Park,USA,52.72,32.8,51.9,44.8,31331,9,2015
+University of California - Los Angeles,USA,64.05,52.2,87.3,41.0,38206,15,2012
+University of California - Los Angeles,USA,67.84,52.9,87.7,42.3,38206,15,2013
+University of California - Los Angeles,USA,78.35,51.9,86.3,46.4,38206,15,2014
+University of California - Los Angeles,USA,76.91,50.7,85.5,49.2,38206,15,2015
+University of California - Santa Barbara,USA,52.15,36.5,72.1,52.6,22020,11,2012
+University of California - Santa Barbara,USA,51.67,35.9,75.6,58.3,22020,11,2013
+University of California - Santa Barbara,USA,54.76,34.3,68.4,61.8,22020,11,2014
+University of California - Santa Barbara,USA,53.63,34.6,70.0,64.3,22020,11,2015
+University of Maryland - Baltimore County,USA,45.1,0.0,0.0,34.4,13908,7,2014
+Pohang University of Science and Technology,South Korea,48.35,0.0,61.7,33.8,3055,4,2014
+Pohang University of Science and Technology,South Korea,48.24,0.0,61.1,36.0,3055,4,2015
+Swedish University of Agricultural Sciences,Sweden,45.4,0.0,0.0,45.2,3879,0,2014
+Swedish University of Agricultural Sciences,Sweden,45.12,0.0,0.0,49.6,3879,0,2015
+University of North Carolina at Chapel Hill,USA,53.09,33.5,69.3,20.2,26518,8,2012
+University of North Carolina at Chapel Hill,USA,52.87,33.7,72.4,32.9,26518,8,2013
+University of North Carolina at Chapel Hill,USA,57.51,35.2,64.5,35.0,26518,8,2014
+University of North Carolina at Chapel Hill,USA,57.09,34.4,65.9,35.3,26518,8,2015
+University of Science and Technology of China,China,46.75,0.0,0.0,25.8,14290,2,2014
+University of Science and Technology of China,China,46.73,0.0,0.0,26.3,14290,2,2015
+Virginia Polytechnic Institute and State University,USA,46.72,0.0,0.0,27.5,30850,10,2014
+Virginia Polytechnic Institute and State University,USA,46.46,0.0,0.0,28.9,30850,10,2015
